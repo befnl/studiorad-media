@@ -1,0 +1,17 @@
+{
+  "quando": "2026-12-04T09:01:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261214-storia-quattrone.jpg"
+  ],
+  "didascalia": "",
+  "esiti": {
+    "ig_story": "ERRORE: Meta 400: The requested resource does not exist",
+    "fb_story": "storia Facebook 1150604687375748"
+  },
+  "pubblicato_il": "2026-12-04T08:01:22.521Z",
+  "da": "sveglia"
+}
